@@ -191,6 +191,7 @@ app.use("/api/admin", adminRoutes);
 app.use("/api/landing", landingRoutes);
 app.use("/api/collections" , collection );
 app.use("/api/coupons" , require('./Routes/Coupon'));
+app.use("/api/campaigns", require("./Routes/Campaign"));
 
 /* =====================================================
    ROOT

@@ -333,6 +333,7 @@ if (useCluster && cluster.isMaster) {
       app.use("/api/landing", require("./Routes/landing"));
       app.use("/api/collections" , require("./Routes/collections") );
       app.use("/api/coupons" , require('./Routes/Coupon'));
+      app.use("/api/campaigns", require("./Routes/Campaign"));
 
       // Admin routes
       app.use('/api/admin', adminRoutes);
@@ -385,7 +386,7 @@ if (useCluster && cluster.isMaster) {
               cancel: 'PUT /api/orders/:id/cancel',
               getAllOrders: 'GET /api/orders (Admin)',
               updateStatus: 'PUT /api/orders/:id/status (Admin)'
-            }
+            } 
           }
         });
       });
@@ -439,7 +440,7 @@ if (useCluster && cluster.isMaster) {
       process.exit(1);
     }
   };
-
+ 
   // Execute the start function
   startServer();
 
